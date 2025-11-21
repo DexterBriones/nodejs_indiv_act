@@ -6,7 +6,7 @@ app.get("/", (req, res) => {
   res.send(`
     <h1>Briones, Dexter Jonas M.</h1>
     <p>Class Section: BSIT-BA-4102</p>
-    <p><i>"You are never too old to set another goal or to dream a new dream."</i></p>
+    <p><i>"The future belongs to those who believe in the beauty of their dreams."</i></p>
   `);
 });
 
